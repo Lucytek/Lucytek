@@ -13,7 +13,7 @@
 
 ### 📌 Progetti
 
-**Legenda:** 🟢 attivo · 🟡 in pausa · 🔵 pianificato · ✅ concluso
+**Legenda:** 🔒 privato · 🟢 attivo · 🟡 in pausa · 🔵 pianificato · ✅ concluso
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
