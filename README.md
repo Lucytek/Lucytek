@@ -17,6 +17,7 @@
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
+| **Cacciaspese** | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🔵 | Dic 2026 |
 | [**YourAnalyticTube**](https://github.com/Lucytek/yt-community-advisor/tree/main) | Analizza il tuo canale YT e ti consiglia le migliori strategie e video da portare per aumentare l'engagement della tua community. | 🟡 | Dic 2026 |
 | [**Tracking prezzi per Instant gaming**](https://github.com/Lucytek/Instant-Gaming-tracking-price-only-for-Stream-Deck) only for Stream Deck | Tracking dei prezzi per i tuoi giochi preferiti su Instant Gaming direttamente dal tuo Stream Deck. | ✅ | Dic 2026 |
 | [**Tracking Deliveroo APP**](https://github.com/Lucytek/streamdeck-deliveroo) (only for Stream Deck) | Segui il tuo ordine direttamente dal tuo Stream Deck, aggiornamenti in tempo reale come da telefono. | ✅ | nov 2026 |
