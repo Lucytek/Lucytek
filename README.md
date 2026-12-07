@@ -7,7 +7,7 @@
 ### 🧭 Di cosa mi occupo
 - 🤖 Bot, automazioni, app e altro 
 - 📱 Piccole applicazioni utili per tutti i giorni o per progetti specifici
-- 🌱 Uso principalmente i programmi: Python, Java, Linux
+- 🌱 Sono aperto a ricevere richieste per eventuali sviluppi o richieste in merito a progetti
 
 ---
 
