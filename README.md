@@ -30,7 +30,7 @@
 ---
 
 ### 🧰 Linguaggi
-`Python` · `Java` · `JavaScript`
+`JavaScript` · `Python` · `CSS` · `HTML`
 
 ---
 
