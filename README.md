@@ -17,7 +17,7 @@
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
-| **Cacciaspese** | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🟢 | dic 2026 → |
+| [**Cacciaspese**](https://github.com/Lucytek/caccia-spese) | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🟢 | dic 2026 → |
 | [**DiscordBlock**](https://github.com/Lucytek/DiscordBlock) 🔒 | Bot che mostra il proprio server Minecraft su Discord tramite applicazione, con varie sezioni come: player, mappa del mondo, statistiche, chat, novità e altro | 🟢 | dic 2026 → |
 | [**StaffBot**](https://github.com/Lucytek/Staffbot) 🔒 | Bot Discord che permette la gestione ticket assistenza tramite chat privata dell'utente e ne permette la comunicazione da un server differente a scelta | 🟢 | dic 2026 → |
 | [**YourAnalyticTube**](https://github.com/Lucytek/yt-community-advisor/tree/main) | Analizza il tuo canale YT e ti consiglia le migliori strategie e video da portare per aumentare l'engagement della tua community. | 🟡 | dic 2026 |
