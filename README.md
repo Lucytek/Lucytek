@@ -17,14 +17,14 @@
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
-| **Cacciaspese** | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🟢 | Dic 2026 → |
-| [**DiscordBlock**](https://github.com/Lucytek/DiscordBlock) 🔒 | Bot che mostra il proprio server Minecraft su Discord tramite applicazione, con varie sezioni come: player, mappa del mondo, statistiche, chat, novità e altro | 🟢 | Dic 2026 → |
-| [**StaffBot**](https://github.com/Lucytek/Staffbot) 🔒 | Bot Discord che permette la gestione ticket assistenza tramite chat privata dell'utente e ne permette la comunicazione da un server differente a scelta | 🟢 | Dic 2026 → |
-| [**YourAnalyticTube**](https://github.com/Lucytek/yt-community-advisor/tree/main) | Analizza il tuo canale YT e ti consiglia le migliori strategie e video da portare per aumentare l'engagement della tua community. | 🟡 | Dic 2026 |
-| [**Tracking prezzi per Instant gaming**](https://github.com/Lucytek/Instant-Gaming-tracking-price-only-for-Stream-Deck) only for Stream Deck | Tracking dei prezzi per i tuoi giochi preferiti su Instant Gaming direttamente dal tuo Stream Deck. | ☑️ | Dic 2026 |
+| **Cacciaspese** | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🟢 | dic 2026 → |
+| [**DiscordBlock**](https://github.com/Lucytek/DiscordBlock) 🔒 | Bot che mostra il proprio server Minecraft su Discord tramite applicazione, con varie sezioni come: player, mappa del mondo, statistiche, chat, novità e altro | 🟢 | dic 2026 → |
+| [**StaffBot**](https://github.com/Lucytek/Staffbot) 🔒 | Bot Discord che permette la gestione ticket assistenza tramite chat privata dell'utente e ne permette la comunicazione da un server differente a scelta | 🟢 | dic 2026 → |
+| [**YourAnalyticTube**](https://github.com/Lucytek/yt-community-advisor/tree/main) | Analizza il tuo canale YT e ti consiglia le migliori strategie e video da portare per aumentare l'engagement della tua community. | 🟡 | dic 2026 |
+| [**Tracking prezzi per Instant gaming**](https://github.com/Lucytek/Instant-Gaming-tracking-price-only-for-Stream-Deck) only for Stream Deck | Tracking dei prezzi per i tuoi giochi preferiti su Instant Gaming direttamente dal tuo Stream Deck. | ☑️ | dic 2026 |
 | [**Tracking Deliveroo APP**](https://github.com/Lucytek/streamdeck-deliveroo) (only for Stream Deck) | Segui il tuo ordine direttamente dal tuo Stream Deck, aggiornamenti in tempo reale come da telefono. | ☑️ | nov 2026 |
 | [**Cacciaprezzi**](https://github.com/Lucytek/cacciaprezzi) | Confronto prezzi tra negozi online, con storico e avvisi sul telefono | 🟢 | nov 2026 → |
-| [**HellBot**](https://github.com/Lucytek/hellbot) 🔒 | Bot Discord che riconosce e smista immagini con l'AI (privato) | ☑️ | nov 2026 → |
+| [**HellBot**](https://github.com/Lucytek/hellbot) 🔒 | Bot Discord che riconosce e smista immagini con l'AI (privato) | ☑️ | nov-dic 2026 |
 | [**Community Discord Server Calendar**](https://github.com/Lucytek/community-discord-server-calendar) 🔒 | Bot Discord con il calendario dei giorni e orari più attivi della community (privato) | ☑️ | ott 2026 |
 
 ---
