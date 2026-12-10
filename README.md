@@ -17,6 +17,7 @@
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
+| [**Spostagiochi**](https://github.com/Lucytek/sposta-giochi) | Applicazione Windows che permette di spostare i giochi da un disco a un altro senza riscaricarli da zero (compatibile con tutti i tipi di launcher) | 🟢 | dic 2026 → |
 | [**Cacciaspese**](https://github.com/Lucytek/caccia-spese) | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🟢 | dic 2026 → |
 | [**DiscordBlock**](https://github.com/Lucytek/DiscordBlock) 🔒 | Bot che mostra il proprio server Minecraft su Discord tramite applicazione, con varie sezioni come: player, mappa del mondo, statistiche, chat, novità e altro | 🟢 | dic 2026 → |
 | [**StaffBot**](https://github.com/Lucytek/Staffbot) 🔒 | Bot Discord che permette la gestione ticket assistenza tramite chat privata dell'utente e ne permette la comunicazione da un server differente a scelta | 🟢 | dic 2026 → |
