@@ -31,7 +31,7 @@
 ---
 
 ### 🧰 Linguaggi
-`JavaScript` · `Python` · `CSS` · `HTML`
+`JavaScript` · `Python` · `CSS` · `HTML` · `C#`
 
 ---
 
