@@ -17,6 +17,7 @@
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
+| [**SizePlus**](https://github.com/Lucytek/sizeplus) | Applicazione che lavora affiancata a Treesize, mostra e spiega nello specifico i file presenti sul tuo disco, consigliandoti quali sono essenziali e quali possono essere rimossi | 🟢 | dic 2026 → |
 | [**Spostagiochi**](https://github.com/Lucytek/sposta-giochi) | Applicazione Windows che permette di spostare i giochi da un disco a un altro senza riscaricarli da zero (compatibile con tutti i tipi di launcher) | 🟢 | dic 2026 → |
 | [**Cacciaspese**](https://github.com/Lucytek/caccia-spese) | Rilevatore automatico di abbonamenti, bollette e spese (auto, bollo) con avvisi prima della scadenza e resoconto delle spese annuali / mensili | 🟢 | dic 2026 → |
 | [**DiscordBlock**](https://github.com/Lucytek/DiscordBlock) 🔒 | Bot che mostra il proprio server Minecraft su Discord tramite applicazione, con varie sezioni come: player, mappa del mondo, statistiche, chat, novità e altro | 🟢 | dic 2026 → |
