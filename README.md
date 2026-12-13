@@ -30,11 +30,6 @@ Webapp per confrontare e cercare solo lavori in smart working
 </td></tr>
 </table>
 <table>
-<tr><td width="1280">
-<b>Rage of Copper</b> · 🔵 · <code>dic 2026</code><br>
-Mod di Minecraft che introduce potenziamenti alle armi grazie al rame
-</td></tr>
-</table>
 
 ---
 
