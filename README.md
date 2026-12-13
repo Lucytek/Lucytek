@@ -19,7 +19,7 @@ Progetti pianificati, presto su GitHub
 
 <table>
 <tr><td width="1280">
-<b>Dontwasteyourgame</b> · 🔵 · <code>dic 2026</code><br>
+<b>Dont waste your game</b> · 🔵 · <code>dic 2026</code><br>
 Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, solo per quella giornata
 </td></tr>
 </table>
