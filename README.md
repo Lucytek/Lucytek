@@ -8,8 +8,8 @@
 ---
 
 ### 🧭 Di cosa mi occupo
-- 🤖 Bot, automazioni, applicazioni, mod di Minecraft, app e altro 
-- 📱 Piccole applicazioni utili per tutti i giorni o per progetti specifici
+- ✍️ Bot, automazioni, applicazioni, mod di Minecraft, app e altro 
+- 📱 Piccoli servizi e sviluppi utili per tutti i giorni o per progetti specifici
 - 🌱 Sono disponibile ad accettare commissioni per lo sviluppo e la realizzazione di progetti personalizzati o eventuali richieste
 
 ---
