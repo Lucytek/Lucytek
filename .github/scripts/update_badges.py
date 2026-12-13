@@ -1,10 +1,10 @@
 """Ricalcola i badge di ogni categoria del README del profilo.
 
-Per ogni categoria legge le righe dei progetti nella tabella a destra:
+Nella tabella dei progetti ogni categoria inizia con la riga che contiene <!--cat-->:
 - linguaggi: dall'attributo data-lang="..." della riga (anche piu' di uno, separati da virgola);
   se manca, prova a chiederlo a GitHub (solo repository pubblici);
 - attivi: conta le righe con lo stato 🟢.
-Poi riscrive i badge tra <!--badges--> e <!--/badges--> e crea i file SVG che mancano.
+Poi riscrive i badge tra <!--badges--> e <!--/badges-->, crea i file SVG che mancano\ne aggiorna il rowspan della cella della categoria.
 """
 import html
 import json
@@ -20,7 +20,7 @@ BADGES = os.path.join(ROOT, "badges")
 BLUE = ("#388bfd", "#4493f8")
 GREEN = ("#2ea043", "#3fb950")
 
-CATEGORY = re.compile(r"<!--badges-->(.*?)<!--/badges-->(.*?)</table>", re.S)
+TABLE = re.compile(r"<table>(?:(?!</table>).)*?<!--cat-->.*?</table>", re.S)
 ROW = re.compile(r"(<tr[^>]*>.*?</tr>)", re.S)
 LANG = re.compile(r'<tr[^>]*\bdata-lang="([^"]*)"')
 REPO = re.compile(r'href="https://github\.com/([^/"]+/[^/"#?]+)"')
@@ -70,10 +70,10 @@ def language_from_github(repo):
         return None
 
 
-def rebuild(match):
-    shown, rows = match.group(1), match.group(2)
+def rebuild_group(rows):
+    """rows: righe <tr> di una categoria; la prima contiene la cella <!--cat-->."""
     langs, active = [], 0
-    for row in ROW.findall(rows):
+    for row in rows:
         found = LANG.search(row)
         names = [x.strip() for x in found.group(1).split(",")] if found else []
         if not found:
@@ -86,6 +86,8 @@ def rebuild(match):
         cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
         if cells and "🟢" in cells[-1]:
             active += 1
+    first = rows[0]
+    shown = re.search(r"<!--badges-->(.*?)<!--/badges-->", first, re.S).group(1)
     # tiene l'ordine dei linguaggi gia' mostrati, aggiunge in fondo quelli nuovi
     before = [alt for _, alt in SHOWN.findall(shown) if not re.match(r"\d+ attiv", alt)]
     ordered = [l for l in before if l in langs] + [l for l in langs if l not in before]
@@ -93,12 +95,35 @@ def rebuild(match):
     if active:
         text = f"{active} attiv{'i' if active > 1 else 'o'}"
         parts.append(ensure_badge(f"attivi-{active}", text, GREEN))
-    return "<!--badges-->" + " ".join(parts) + "<!--/badges-->" + rows + "</table>"
+    first = re.sub(r"<!--badges-->.*?<!--/badges-->",
+                   lambda m: "<!--badges-->" + " ".join(parts) + "<!--/badges-->", first, flags=re.S)
+    # la cella della categoria si estende su tutti i suoi progetti
+    first = re.sub(r'<td rowspan="\d+"([^>]*>)<!--cat-->', f'<td rowspan="{len(rows)}"\\1<!--cat-->', first)
+    return [first] + rows[1:]
 
+
+def rebuild_table(match):
+    body = match.group(0)
+    rows = ROW.findall(body)
+    out, group = [], []
+    for row in rows:
+        if "<!--cat-->" in row:
+            if group:
+                out += rebuild_group(group)
+            group = [row]
+        elif group:
+            group.append(row)
+        else:
+            out.append(row)  # intestazione
+    if group:
+        out += rebuild_group(group)
+    for old, new in zip(rows, out):
+        body = body.replace(old, new, 1)
+    return body
 
 def main():
     text = open(README, encoding="utf-8").read()
-    new = CATEGORY.sub(rebuild, text)
+    new = TABLE.sub(rebuild_table, text)
     if new != text:
         with open(README, "w", encoding="utf-8", newline="") as f:
             f.write(new)

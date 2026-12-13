@@ -28,94 +28,29 @@
 
 ### 📂 I miei progetti
 <!--
-  NUOVO PROGETTO: copia questa riga dentro la tabellina della sua categoria (a destra)
-  e cambia link, nome, descrizione, linguaggio e stato (🟢 attivo · 🟡 in pausa · ☑️ concluso).
-  Aggiungi " 🔒" dopo </a> se è privato. Linguaggi e numero di attivi si aggiornano da soli.
+  NUOVO PROGETTO: copia questa riga subito sotto l'ultimo progetto della sua categoria
+  e cambia linguaggio, link, nome, descrizione e stato (🟢 attivo · 🟡 in pausa · ☑️ concluso).
+  Aggiungi " 🔒" dopo </a> se è privato. Linguaggi, numero di attivi e altezza della categoria si aggiornano da soli.
 
-  <tr data-lang="Python"><td width="38%"><a href="https://github.com/Lucytek/NOME-REPO"><b>Nome progetto</b></a></td><td width="52%"><sub>Descrizione breve</sub></td><td width="10%" align="center">🟢</td></tr>
+  <tr data-lang="Python"><td><a href="https://github.com/Lucytek/NOME-REPO">Nome progetto</a></td><td>Descrizione breve</td><td align="center">🟢</td></tr>
 -->
 <sub>Legenda: 🔒 privato · 🟢 attivo · 🟡 in pausa · ☑️ concluso</sub>
 
 <table>
-<tr>
-<td width="36%" valign="top">
-<b>🤖 <a href="https://github.com/stars/Lucytek/lists/discords-bot">Discord Bot</a></b><br>
-<sub>Bot e comandi personalizzati per Discord</sub><br>
-<!--badges--><img src="badges/python.svg" alt="Python"> <img src="badges/javascript.svg" alt="JavaScript"> <img src="badges/attivi-2.svg" alt="2 attivi"><!--/badges-->
-</td>
-<td valign="top">
-<table width="100%">
-<tr data-lang="JavaScript"><td width="38%"><a href="https://github.com/Lucytek/DiscordBlock"><b>DiscordBlock</b></a> 🔒</td><td width="52%"><sub>Server Minecraft dentro Discord</sub></td><td width="10%" align="center">🟢</td></tr>
-<tr data-lang="JavaScript"><td width="38%"><a href="https://github.com/Lucytek/Staffbot"><b>StaffBot</b></a> 🔒</td><td width="52%"><sub>Ticket assistenza via DM</sub></td><td width="10%" align="center">🟢</td></tr>
-<tr data-lang="Python"><td width="38%"><a href="https://github.com/Lucytek/hellbot"><b>HellBot</b></a> 🔒</td><td width="52%"><sub>Smista immagini con l'AI</sub></td><td width="10%" align="center">☑️</td></tr>
-<tr data-lang="JavaScript"><td width="38%"><a href="https://github.com/Lucytek/community-discord-server-calendar"><b>Community Calendar</b></a> 🔒</td><td width="52%"><sub>Orari più attivi della community</sub></td><td width="10%" align="center">☑️</td></tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="36%" valign="top">
-<b>📱 <a href="https://github.com/stars/Lucytek/lists/app-phone">App Phone</a></b><br>
-<sub>App utili da usare anche su cellulare</sub><br>
-<!--badges--><img src="badges/python.svg" alt="Python"> <img src="badges/html.svg" alt="HTML"> <img src="badges/attivi-3.svg" alt="3 attivi"><!--/badges-->
-</td>
-<td valign="top">
-<table width="100%">
-<tr data-lang="Python"><td width="38%"><a href="https://github.com/Lucytek/cacciaprezzi"><b>Cacciaprezzi</b></a></td><td width="52%"><sub>Confronto prezzi con storico e avvisi</sub></td><td width="10%" align="center">🟢</td></tr>
-<tr data-lang="HTML"><td width="38%"><a href="https://github.com/Lucytek/cacciaspese"><b>Cacciaspese</b></a></td><td width="52%"><sub>Abbonamenti e bollette con scadenze</sub></td><td width="10%" align="center">🟢</td></tr>
-<tr data-lang="HTML"><td width="38%"><a href="https://github.com/Lucytek/service-car"><b>Service Car</b></a> 🔒</td><td width="52%"><sub>Registro manutenzioni dell'auto</sub></td><td width="10%" align="center">🟢</td></tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="36%" valign="top">
-<b>🖥️ <a href="https://github.com/stars/Lucytek/lists/application">Application</a></b><br>
-<sub>Applicazioni per PC</sub><br>
-<!--badges--><img src="badges/csharp.svg" alt="C#"> <img src="badges/attivi-2.svg" alt="2 attivi"><!--/badges-->
-</td>
-<td valign="top">
-<table width="100%">
-<tr data-lang="C#"><td width="38%"><a href="https://github.com/Lucytek/sposta-giochi"><b>Spostagiochi</b></a></td><td width="52%"><sub>Sposta giochi tra dischi senza riscaricarli</sub></td><td width="10%" align="center">🟢</td></tr>
-<tr data-lang="C#"><td width="38%"><a href="https://github.com/Lucytek/sizeplus"><b>SizePlus</b></a></td><td width="52%"><sub>Spiega i file del disco, affianca TreeSize</sub></td><td width="10%" align="center">🟢</td></tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="36%" valign="top">
-<b>🌐 <a href="https://github.com/stars/Lucytek/lists/web-app">Web App</a></b><br>
-<sub>Sistemi funzionanti da interfaccia web</sub><br>
-<!--badges--><img src="badges/python.svg" alt="Python"><!--/badges-->
-</td>
-<td valign="top">
-<table width="100%">
-<tr data-lang="Python"><td width="38%"><a href="https://github.com/Lucytek/yt-community-advisor"><b>YourAnalyticTube</b></a></td><td width="52%"><sub>Consigli per far crescere il canale YT</sub></td><td width="10%" align="center">🟡</td></tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="36%" valign="top">
-<b>⛏️ <a href="https://github.com/stars/Lucytek/lists/minecraft-mods">Minecraft Mods</a></b><br>
-<sub>Mod sviluppate per Minecraft</sub><br>
-<!--badges--><img src="badges/java.svg" alt="Java"> <img src="badges/attivi-1.svg" alt="1 attivo"><!--/badges-->
-</td>
-<td valign="top">
-<table width="100%">
-<tr data-lang="Java"><td width="38%"><a href="https://github.com/Lucytek/recipe-bench"><b>Recipe Bench</b></a></td><td width="52%"><sub>Crea ricette in gioco, senza JSON</sub></td><td width="10%" align="center">🟢</td></tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="36%" valign="top">
-<b>🎛️ <a href="https://github.com/stars/Lucytek/lists/stream-deck-plugin">Stream Deck Plugin</a></b><br>
-<sub>Plugin per chi ha uno Stream Deck</sub><br>
-<!--badges--><img src="badges/javascript.svg" alt="JavaScript"><!--/badges-->
-</td>
-<td valign="top">
-<table width="100%">
-<tr data-lang="JavaScript"><td width="38%"><a href="https://github.com/Lucytek/streamdeck-deliveroo"><b>Tracking Deliveroo</b></a></td><td width="52%"><sub>Stato dell'ordine sul tasto</sub></td><td width="10%" align="center">☑️</td></tr>
-<tr data-lang="JavaScript"><td width="38%"><a href="https://github.com/Lucytek/Instant-Gaming-tracking-price-only-for-Stream-Deck"><b>Tracking Instant Gaming</b></a></td><td width="52%"><sub>Prezzi e sconti sul tasto</sub></td><td width="10%" align="center">☑️</td></tr>
-</table>
-</td>
-</tr>
+<tr><th>Categoria</th><th>Progetto</th><th>Descrizione</th><th>Stato</th></tr>
+<tr data-lang="JavaScript"><td rowspan="4" valign="top"><!--cat--><b>🤖 <a href="https://github.com/stars/Lucytek/lists/discords-bot">Discord Bot</a></b><br><sub>Bot e comandi personalizzati per Discord</sub><br><!--badges--><img src="badges/python.svg" alt="Python"> <img src="badges/javascript.svg" alt="JavaScript"> <img src="badges/attivi-2.svg" alt="2 attivi"><!--/badges--></td><td><a href="https://github.com/Lucytek/DiscordBlock">DiscordBlock</a> 🔒</td><td>Server Minecraft dentro Discord</td><td align="center">🟢</td></tr>
+<tr data-lang="JavaScript"><td><a href="https://github.com/Lucytek/Staffbot">StaffBot</a> 🔒</td><td>Ticket assistenza via DM</td><td align="center">🟢</td></tr>
+<tr data-lang="Python"><td><a href="https://github.com/Lucytek/hellbot">HellBot</a> 🔒</td><td>Smista immagini con l'AI</td><td align="center">☑️</td></tr>
+<tr data-lang="JavaScript"><td><a href="https://github.com/Lucytek/community-discord-server-calendar">Community Calendar</a> 🔒</td><td>Orari più attivi della community</td><td align="center">☑️</td></tr>
+<tr data-lang="Python"><td rowspan="3" valign="top"><!--cat--><b>📱 <a href="https://github.com/stars/Lucytek/lists/app-phone">App Phone</a></b><br><sub>App utili da usare anche su cellulare</sub><br><!--badges--><img src="badges/python.svg" alt="Python"> <img src="badges/html.svg" alt="HTML"> <img src="badges/attivi-3.svg" alt="3 attivi"><!--/badges--></td><td><a href="https://github.com/Lucytek/cacciaprezzi">Cacciaprezzi</a></td><td>Confronto prezzi con storico e avvisi</td><td align="center">🟢</td></tr>
+<tr data-lang="HTML"><td><a href="https://github.com/Lucytek/cacciaspese">Cacciaspese</a></td><td>Abbonamenti e bollette con scadenze</td><td align="center">🟢</td></tr>
+<tr data-lang="HTML"><td><a href="https://github.com/Lucytek/service-car">Service Car</a> 🔒</td><td>Registro manutenzioni dell'auto</td><td align="center">🟢</td></tr>
+<tr data-lang="C#"><td rowspan="2" valign="top"><!--cat--><b>🖥️ <a href="https://github.com/stars/Lucytek/lists/application">Application</a></b><br><sub>Applicazioni per PC</sub><br><!--badges--><img src="badges/csharp.svg" alt="C#"> <img src="badges/attivi-2.svg" alt="2 attivi"><!--/badges--></td><td><a href="https://github.com/Lucytek/sposta-giochi">Spostagiochi</a></td><td>Sposta giochi tra dischi senza riscaricarli</td><td align="center">🟢</td></tr>
+<tr data-lang="C#"><td><a href="https://github.com/Lucytek/sizeplus">SizePlus</a></td><td>Spiega i file del disco, affianca TreeSize</td><td align="center">🟢</td></tr>
+<tr data-lang="Python"><td rowspan="1" valign="top"><!--cat--><b>🌐 <a href="https://github.com/stars/Lucytek/lists/web-app">Web App</a></b><br><sub>Sistemi funzionanti da interfaccia web</sub><br><!--badges--><img src="badges/python.svg" alt="Python"><!--/badges--></td><td><a href="https://github.com/Lucytek/yt-community-advisor">YourAnalyticTube</a></td><td>Consigli per far crescere il canale YT</td><td align="center">🟡</td></tr>
+<tr data-lang="Java"><td rowspan="1" valign="top"><!--cat--><b>⛏️ <a href="https://github.com/stars/Lucytek/lists/minecraft-mods">Minecraft Mods</a></b><br><sub>Mod sviluppate per Minecraft</sub><br><!--badges--><img src="badges/java.svg" alt="Java"> <img src="badges/attivi-1.svg" alt="1 attivo"><!--/badges--></td><td><a href="https://github.com/Lucytek/recipe-bench">Recipe Bench</a></td><td>Crea ricette in gioco, senza JSON</td><td align="center">🟢</td></tr>
+<tr data-lang="JavaScript"><td rowspan="2" valign="top"><!--cat--><b>🎛️ <a href="https://github.com/stars/Lucytek/lists/stream-deck-plugin">Stream Deck Plugin</a></b><br><sub>Plugin per chi ha uno Stream Deck</sub><br><!--badges--><img src="badges/javascript.svg" alt="JavaScript"><!--/badges--></td><td><a href="https://github.com/Lucytek/streamdeck-deliveroo">Tracking Deliveroo</a></td><td>Stato dell'ordine sul tasto</td><td align="center">☑️</td></tr>
+<tr data-lang="JavaScript"><td><a href="https://github.com/Lucytek/Instant-Gaming-tracking-price-only-for-Stream-Deck">Tracking Instant Gaming</a></td><td>Prezzi e sconti sul tasto</td><td align="center">☑️</td></tr>
 </table>
 
 ---
