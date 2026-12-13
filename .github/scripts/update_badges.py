@@ -36,13 +36,13 @@ def slug(text):
 
 def badge_svg(text, colors):
     bg, fg = colors
-    w = math.ceil(len(text) * 6.6 + 18)
+    w = math.ceil(len(text) * 7.6 + 24)
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="20" viewBox="0 0 {w} 20">'
-        f'<rect width="{w}" height="20" rx="10" fill="{bg}" fill-opacity="0.2"/>'
-        f'<text x="{w / 2:g}" y="14" text-anchor="middle" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="26" viewBox="0 0 {w} 26">'
+        f'<rect width="{w}" height="26" rx="13" fill="{bg}" fill-opacity="0.2"/>'
+        f'<text x="{w / 2:g}" y="18" text-anchor="middle" '
         f'font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" '
-        f'font-size="12" font-weight="500" fill="{fg}">{html.escape(text)}</text></svg>'
+        f'font-size="14" font-weight="500" fill="{fg}">{html.escape(text)}</text></svg>'
     )
 
 
