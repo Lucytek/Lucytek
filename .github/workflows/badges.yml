@@ -1,0 +1,34 @@
+name: Aggiorna badge
+
+# Parte quando modifichi il README (o a mano dalla scheda Actions)
+on:
+  push:
+    paths:
+      - README.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  badges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ricalcola linguaggi e attivi
+        run: python3 .github/scripts/update_badges.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Salva le modifiche
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md badges
+            git commit -m "Badge aggiornati"
+            git push
+          else
+            echo "Badge già aggiornati"
+          fi
