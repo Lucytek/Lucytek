@@ -2,6 +2,10 @@
 <p align="center">
 </p>
 
+<p align="center">
+  <a href="https://www.buymeacoffee.com/lucytek"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy me a coffee" height="45"></a>
+</p>
+
 ---
 
 ### 🧭 Di cosa mi occupo
@@ -37,11 +41,5 @@
 `JavaScript` · `Python` · `CSS` · `HTML` · `C#`
 
 ---
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/lucytek">
-    <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=👨‍💻&slug=lucytek&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" alt="Buy me a coffee" height="45">
-  </a>
-</p>
 
 <p align="center"><sub>Aggiornato a dicembre 2026</sub></p>
