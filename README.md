@@ -28,7 +28,7 @@ Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, s
 
 ### 📂 I miei progetti
 <!--
-  NUOVO PROGETTO: copia questa riga subito sotto l'ultimo progetto della sua categoria
+  NUOVO PROGETTO: copia questa riga subito sotto l'ultimo progetto della sua categoria (prima della riga di separazione)
   e cambia linguaggio, link, nome, descrizione e stato (🟢 attivo · 🟡 in pausa · ☑️ concluso).
   Aggiungi " 🔒" dopo </a> se è privato. Linguaggi, numero di attivi e altezza della categoria si aggiornano da soli.
 
@@ -42,13 +42,18 @@ Legenda: 🔒 privato · 🟢 attivo · 🟡 in pausa · ☑️ concluso
 <tr data-lang="JavaScript"><td><a href="https://github.com/Lucytek/Staffbot">StaffBot</a> 🔒</td><td>Ticket assistenza via DM</td><td align="center">🟢</td></tr>
 <tr data-lang="Python"><td><a href="https://github.com/Lucytek/hellbot">HellBot</a> 🔒</td><td>Smista immagini con l'AI</td><td align="center">☑️</td></tr>
 <tr data-lang="JavaScript"><td><a href="https://github.com/Lucytek/community-discord-server-calendar">Community Calendar</a> 🔒</td><td>Orari più attivi della community</td><td align="center">☑️</td></tr>
+<tr><td colspan="4"><!--sep--></td></tr>
 <tr data-lang="Python"><td rowspan="3" valign="top"><!--cat--><p><b>📱 <a href="https://github.com/stars/Lucytek/lists/app-phone">App Phone</a></b></p><p>App utili da usare anche su cellulare</p><p><!--badges--><img src="badges/python.svg" alt="Python"> <img src="badges/html.svg" alt="HTML"> <img src="badges/attivi-3.svg" alt="3 attivi"><!--/badges--></p></td><td><a href="https://github.com/Lucytek/cacciaprezzi">Cacciaprezzi</a></td><td>Confronto prezzi con storico e avvisi</td><td align="center">🟢</td></tr>
 <tr data-lang="HTML"><td><a href="https://github.com/Lucytek/cacciaspese">Cacciaspese</a></td><td>Abbonamenti e bollette con scadenze</td><td align="center">🟢</td></tr>
 <tr data-lang="HTML"><td><a href="https://github.com/Lucytek/service-car">Service Car</a> 🔒</td><td>Registro manutenzioni dell'auto</td><td align="center">🟢</td></tr>
+<tr><td colspan="4"><!--sep--></td></tr>
 <tr data-lang="C#"><td rowspan="2" valign="top"><!--cat--><p><b>🖥️ <a href="https://github.com/stars/Lucytek/lists/application">Application</a></b></p><p>Applicazioni per PC</p><p><!--badges--><img src="badges/csharp.svg" alt="C#"> <img src="badges/attivi-2.svg" alt="2 attivi"><!--/badges--></p></td><td><a href="https://github.com/Lucytek/sposta-giochi">Spostagiochi</a></td><td>Sposta giochi tra dischi senza riscaricarli</td><td align="center">🟢</td></tr>
 <tr data-lang="C#"><td><a href="https://github.com/Lucytek/sizeplus">SizePlus</a></td><td>Spiega i file del disco, affianca TreeSize</td><td align="center">🟢</td></tr>
+<tr><td colspan="4"><!--sep--></td></tr>
 <tr data-lang="Python"><td rowspan="1" valign="top"><!--cat--><p><b>🌐 <a href="https://github.com/stars/Lucytek/lists/web-app">Web App</a></b></p><p>Sistemi funzionanti da interfaccia web</p><p><!--badges--><img src="badges/python.svg" alt="Python"><!--/badges--></p></td><td><a href="https://github.com/Lucytek/yt-community-advisor">YourAnalyticTube</a></td><td>Consigli per far crescere il canale YT</td><td align="center">🟡</td></tr>
+<tr><td colspan="4"><!--sep--></td></tr>
 <tr data-lang="Java"><td rowspan="1" valign="top"><!--cat--><p><b>⛏️ <a href="https://github.com/stars/Lucytek/lists/minecraft-mods">Minecraft Mods</a></b></p><p>Mod sviluppate per Minecraft</p><p><!--badges--><img src="badges/java.svg" alt="Java"> <img src="badges/attivi-1.svg" alt="1 attivo"><!--/badges--></p></td><td><a href="https://github.com/Lucytek/recipe-bench">Recipe Bench</a></td><td>Crea ricette in gioco, senza JSON</td><td align="center">🟢</td></tr>
+<tr><td colspan="4"><!--sep--></td></tr>
 <tr data-lang="JavaScript"><td rowspan="2" valign="top"><!--cat--><p><b>🎛️ <a href="https://github.com/stars/Lucytek/lists/stream-deck-plugin">Stream Deck Plugin</a></b></p><p>Plugin per chi ha uno Stream Deck</p><p><!--badges--><img src="badges/javascript.svg" alt="JavaScript"><!--/badges--></p></td><td><a href="https://github.com/Lucytek/streamdeck-deliveroo">Tracking Deliveroo</a></td><td>Stato dell'ordine sul tasto</td><td align="center">☑️</td></tr>
 <tr data-lang="JavaScript"><td><a href="https://github.com/Lucytek/Instant-Gaming-tracking-price-only-for-Stream-Deck">Tracking Instant Gaming</a></td><td>Prezzi e sconti sul tasto</td><td align="center">☑️</td></tr>
 </table>

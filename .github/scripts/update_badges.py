@@ -107,7 +107,12 @@ def rebuild_table(match):
     rows = ROW.findall(body)
     out, group = [], []
     for row in rows:
-        if "<!--cat-->" in row:
+        if "<!--sep-->" in row:  # riga vuota che separa due categorie
+            if group:
+                out += rebuild_group(group)
+            group = []
+            out.append(row)
+        elif "<!--cat-->" in row:
             if group:
                 out += rebuild_group(group)
             group = [row]
