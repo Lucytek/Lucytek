@@ -19,7 +19,7 @@ Progetti pianificati, presto su GitHub
 
 <table>
 <tr><td width="1280">
-<b>🎁 Dontwasteyourgame</b> · 🔵 pianificato · <code>dic 2026</code><br>
+<b>Dontwasteyourgame</b> · 🔵 · <code>dic 2026</code><br>
 Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, solo per quella giornata
 </td></tr>
 </table>
@@ -34,7 +34,7 @@ Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, s
 
   <tr data-lang="Python"><td><a href="https://github.com/Lucytek/NOME-REPO">Nome progetto</a></td><td>Descrizione breve</td><td align="center">🟢</td></tr>
 -->
-Legenda: 🔒 privato · 🟢 attivo · 🟡 in pausa · ☑️ concluso
+Legenda: 🔒 privato · 🟢 attivo · 🔵 pianificato · 🟡 in pausa · ☑️ concluso
 
 <table>
 <tr><th width="400">Categoria</th><th width="280">Progetto</th><th width="500">Descrizione</th><th width="100">Stato</th></tr>
