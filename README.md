@@ -23,6 +23,12 @@ Progetti pianificati, presto su GitHub
 Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, solo per quella giornata
 </td></tr>
 </table>
+<table>
+<tr><td width="1280">
+<b>Workline</b> · 🔵 · <code>dic 2026</code><br>
+Webapp per confrontare e cercare solo lavori in smart working
+</td></tr>
+</table>
 
 ---
 
