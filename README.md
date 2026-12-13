@@ -1,10 +1,9 @@
 <h1 align="center">Salve, sono Lucytek 👋</h1>
-<p align="center">
-</p>
 
 <p align="center">
   <a href="https://www.buymeacoffee.com/lucytek"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy me a coffee" height="45"></a>
 </p>
+<p align="center"><i>Se un mio progetto ti ha fatto risparmiare tempo, offrimi un caffè: mi aiuta a crearne di nuovi ☕</i></p>
 
 ---
 
@@ -21,6 +20,7 @@
 
 | Progetto | Descrizione | Stato | Periodo |
 |---|---|---|---|
+| [**Recipe Bench**](https://github.com/Lucytek/recipe-bench) | Mod per Minecraft (Fabric, Forge, NeoForge · 1.20.1 → 26.3): un banco che permette di creare ricette di crafting, cottura e incudine direttamente in gioco, senza file JSON. Su [Modrinth](https://modrinth.com/mod/recipe-bench) e [CurseForge](https://www.curseforge.com/minecraft/mc-mods/recipe-bench) | 🟢 | dic 2026 → |
 | **Dontwasteyourgame**| Programma che invia notifiche quotidiane su quali giochi possono essere riscattati gratuitamente, da vari launcher SOLO nella stessa giornata | 🔵 | dic 2026 |
 | [**Service Car**](https://github.com/Lucytek/service-car) 🔒 | App che aiuta a gestire tutte le manutenzioni dell'auto (varianti disponibili in base alla marca dell'auto) | 🟢 | dic 2026 → |
 | [**SizePlus**](https://github.com/Lucytek/sizeplus) | Applicazione che lavora affiancata a Treesize, mostra e spiega nello specifico i file presenti sul tuo disco, consigliandoti quali sono essenziali e quali possono essere rimossi | 🟢 | dic 2026 → |
@@ -38,7 +38,7 @@
 ---
 
 ### 🧰 Linguaggi
-`JavaScript` · `Python` · `CSS` · `HTML` · `C#`
+`JavaScript` · `Python` · `Java` · `CSS` · `HTML` · `C#`
 
 ---
 
