@@ -96,7 +96,7 @@ def rebuild_group(rows):
         text = f"{active} attiv{'i' if active > 1 else 'o'}"
         parts.append(ensure_badge(f"attivi-{active}", text, GREEN))
     first = re.sub(r"<!--badges-->.*?<!--/badges-->",
-                   lambda m: "<!--badges-->" + " ".join(parts) + "<!--/badges-->", first, flags=re.S)
+                   lambda m: "<!--badges-->" + "&nbsp;".join(parts) + "<!--/badges-->", first, flags=re.S)
     # la cella della categoria si estende su tutti i suoi progetti
     first = re.sub(r'<td rowspan="\d+"([^>]*>)<!--cat-->', f'<td rowspan="{len(rows)}"\\1<!--cat-->', first)
     return [first] + rows[1:]
