@@ -1,0 +1,157 @@
+# ============================================================
+#  I MIEI PROGETTI  -  modifica SOLO questo file
+# ============================================================
+#  Le righe che iniziano con # sono note: vengono ignorate.
+#  Ogni riga e' "chiave: valore". Le righe vuote non contano.
+#
+#  categoria:  inizia una nuova categoria (poi lista, descrizione)
+#  progetto:   inizia un nuovo progetto nella categoria sopra
+#  arrivo:     un progetto della sezione "In arrivo"
+#
+#  stato: attivo | pianificato | pausa | concluso
+#  privato: si   (se il repository e' privato; altrimenti ometti)
+#
+#  L'ordine qui e' l'ordine nel README: per spostare un progetto
+#  taglia le sue righe e incollale sotto un'altra categoria.
+# ============================================================
+
+# Linguaggi da mostrare in "Linguaggi" anche se nessun progetto li usa
+altri-linguaggi: CSS
+
+
+# ---------------- IN ARRIVO ----------------
+
+arrivo: Dont waste your game
+data: dic 2026
+descrizione: Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, solo per quella giornata
+
+arrivo: Workline
+data: dic 2026
+descrizione: Webapp per confrontare e cercare solo lavori in smart working
+
+
+# ---------------- CATEGORIE ----------------
+
+categoria: Discord Bot 🤖
+lista: discords-bot
+descrizione: Bot e comandi personalizzati per Discord
+
+  progetto: DiscordBlock
+  repo: DiscordBlock
+  linguaggio: JavaScript
+  descrizione: Attività Server Minecraft dentro il server Discord
+  stato: attivo
+  privato: si
+
+  progetto: StaffBot
+  repo: Staffbot
+  linguaggio: JavaScript
+  descrizione: Ticket assistenza via DM
+  stato: attivo
+  privato: si
+
+  progetto: HellBot
+  repo: hellbot
+  linguaggio: Python
+  descrizione: Smista immagini con l'AI
+  stato: concluso
+  privato: si
+
+  progetto: Community Calendar
+  repo: community-discord-server-calendar
+  linguaggio: JavaScript
+  descrizione: Orari più attivi della community
+  stato: concluso
+  privato: si
+
+
+categoria: App Phone 📱
+lista: app-phone
+descrizione: App utili da usare anche su cellulare
+
+  progetto: Cacciaprezzi
+  repo: cacciaprezzi
+  linguaggio: Python
+  descrizione: Confronto prezzi con storico e avvisi
+  stato: attivo
+
+  progetto: Cacciaspese
+  repo: cacciaspese
+  linguaggio: HTML
+  descrizione: Registro per monitorare abbonamenti e costi con scadenze
+  stato: attivo
+
+  progetto: Service Car
+  repo: service-car
+  linguaggio: HTML
+  descrizione: Registro manutenzioni dell'auto
+  stato: attivo
+  privato: si
+
+
+categoria: Application 🖥️
+lista: application
+descrizione: Applicazioni per PC
+
+  progetto: Spostagiochi
+  repo: sposta-giochi
+  linguaggio: C#
+  descrizione: Sposta giochi tra dischi senza riscaricarli
+  stato: attivo
+
+  progetto: SizePlus
+  repo: sizeplus
+  linguaggio: C#
+  descrizione: Spiega i file del disco, affianca TreeSize
+  stato: attivo
+
+
+categoria: Web App 🌐
+lista: web-app
+descrizione: Sistemi funzionanti da interfaccia web
+
+  progetto: YourAnalyticTube
+  repo: yt-community-advisor
+  linguaggio: Python
+  descrizione: Consigli per far crescere il canale YT
+  stato: pausa
+
+
+categoria: Minecraft Mods ⛏️
+lista: minecraft-mods
+descrizione: Mod sviluppate per Minecraft
+
+  progetto: Recipe Bench
+  repo: recipe-bench
+  linguaggio: Java
+  descrizione: Mod che permette di creare ricette personalizzate direttamente in gioco
+  stato: concluso
+
+  progetto: Rage of Copper
+  repo: rage-of-copper
+  linguaggio: Java
+  descrizione: Armi infuse col rame che scaricano elettricità a ogni colpo
+  stato: attivo
+
+  progetto: Rainbow Gun
+  repo: rainbow-gun
+  linguaggio: Java
+  descrizione: Revolver arcobaleno a 7 colpi con un finale cinematico per ogni colore
+  stato: attivo
+
+
+categoria: Stream Deck Plugin 🎛️
+lista: stream-deck-plugin
+descrizione: Plugin per chi ha uno Stream Deck
+
+  progetto: Tracking Deliveroo
+  repo: streamdeck-deliveroo
+  linguaggio: JavaScript
+  descrizione: Stato dell'ordine su StreamDeck
+  stato: concluso
+
+  progetto: Tracking Instant Gaming
+  repo: Instant-Gaming-tracking-price-only-for-Stream-Deck
+  linguaggio: JavaScript
+  descrizione: Prezzi e sconti instant gaming su StreamDeck
+  stato: concluso
