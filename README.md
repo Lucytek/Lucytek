@@ -20,6 +20,7 @@ Progetti pianificati, presto su GitHub
 
 <table><tr><td width="1280"><b>Dont waste your game</b> · 🔵 · <code>dic 2026</code><br>Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, solo per quella giornata</td></tr></table>
 <table><tr><td width="1280"><b>Workline</b> · 🔵 · <code>dic 2026</code><br>Webapp per confrontare e cercare solo lavori in smart working</td></tr></table>
+<table><tr><td width="1280"><b>TAP Money</b> · 🔵 · <code>dic 2026</code><br>App per scambiarsi facilmente i soldi tra amici</td></tr></table>
 
 ---
 
@@ -41,7 +42,7 @@ Legenda: 🔒 privato · 🟢 attivo · 🔵 pianificato · 🟡 in pausa · ☑
 <tr><td width="400" rowspan="2" valign="top"><a href="https://github.com/stars/Lucytek/lists/application"><b>Application 🖥️</b></a><br><sub>Applicazioni per PC</sub><br><br><img src="badges/csharp.svg" alt="C#"></td><td width="280"><a href="https://github.com/Lucytek/sposta-giochi">Spostagiochi</a></td><td width="500">Sposta giochi tra dischi senza riscaricarli</td><td width="100" align="center">☑️</td></tr>
 <tr><td width="280"><a href="https://github.com/Lucytek/sizeplus">SizePlus</a></td><td width="500">Spiega i file del disco, affianca TreeSize</td><td width="100" align="center">☑️</td></tr>
 <tr><td colspan="4"></td></tr>
-<tr><td width="400" rowspan="2" valign="top"><a href="https://github.com/stars/Lucytek/lists/web-app"><b>Web App 🌐</b></a><br><sub>Sistemi funzionanti da interfaccia web</sub><br><br><img src="badges/java.svg" alt="Java"> <img src="badges/python.svg" alt="Python"> <img src="badges/attivi-1.svg" alt="1 attivi"></td><td width="280"><a href="https://github.com/Lucytek/tapmoney">Tap money</a></td><td width="500">Applicazione per far pagare i debiti gli amici che non hanno mai dietro i soldi cartacei</td><td width="100" align="center">🟢</td></tr>
+<tr><td width="400" rowspan="2" valign="top"><a href="https://github.com/stars/Lucytek/lists/web-app"><b>Web App 🌐</b></a><br><sub>Sistemi funzionanti da interfaccia web</sub><br><br><img src="badges/javascript.svg" alt="JavaScript"> <img src="badges/python.svg" alt="Python"> <img src="badges/attivi-1.svg" alt="1 attivi"></td><td width="280"><a href="https://github.com/Lucytek/tapmoney">Tap money</a></td><td width="500">Applicazione per far pagare i debiti gli amici che non hanno mai dietro i soldi cartacei</td><td width="100" align="center">🟢</td></tr>
 <tr><td width="280"><a href="https://github.com/Lucytek/yt-community-advisor">YourAnalyticTube</a></td><td width="500">Consigli per far crescere il canale YT</td><td width="100" align="center">🟡</td></tr>
 <tr><td colspan="4"></td></tr>
 <tr><td width="400" rowspan="3" valign="top"><a href="https://github.com/stars/Lucytek/lists/minecraft-mods"><b>Minecraft Mods ⛏️</b></a><br><sub>Mod sviluppate per Minecraft</sub><br><br><img src="badges/java.svg" alt="Java"> <img src="badges/attivi-2.svg" alt="2 attivi"></td><td width="280"><a href="https://github.com/Lucytek/recipe-bench">Recipe Bench</a></td><td width="500">Mod che permette di creare ricette personalizzate direttamente in gioco</td><td width="100" align="center">☑️</td></tr>
@@ -56,7 +57,7 @@ Legenda: 🔒 privato · 🟢 attivo · 🔵 pianificato · 🟡 in pausa · ☑
 
 ### 🧰 Linguaggi
 
-`JavaScript` · `Java` · `Python` · `HTML` · `C#` · `CSS`
+`JavaScript` · `Python` · `Java` · `HTML` · `C#` · `CSS`
 
 ---
 
