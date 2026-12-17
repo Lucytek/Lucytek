@@ -115,7 +115,7 @@ descrizione: Sistemi funzionanti da interfaccia web
 
   progetto: Tap money
   repo: tapmoney
-  linguaggio: Java
+  linguaggio: JavaScript
   descrizione: Applicazione per far pagare i debiti gli amici che non hanno mai dietro i soldi cartacei
   stato: attivo
   
