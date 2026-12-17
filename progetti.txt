@@ -101,14 +101,13 @@ descrizione: Applicazioni per PC
   repo: sposta-giochi
   linguaggio: C#
   descrizione: Sposta giochi tra dischi senza riscaricarli
-  stato: attivo
+  stato: concluso
 
   progetto: SizePlus
   repo: sizeplus
   linguaggio: C#
   descrizione: Spiega i file del disco, affianca TreeSize
-  stato: attivo
-
+  stato: concluso
 
 categoria: Web App 🌐
 lista: web-app
