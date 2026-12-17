@@ -29,10 +29,6 @@ arrivo: Workline
 data: dic 2026
 descrizione: Webapp per confrontare e cercare solo lavori in smart working
 
-arrivo: TAP Money
-data: dic 2026
-descrizione: App per scambiarsi facilmente i soldi tra amici
-
 
 # ---------------- CATEGORIE ----------------
 
