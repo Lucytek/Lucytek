@@ -113,6 +113,12 @@ categoria: Web App 🌐
 lista: web-app
 descrizione: Sistemi funzionanti da interfaccia web
 
+  progetto: Tap money
+  repo: tapmoney
+  linguaggio: Java
+  descrizione: Applicazione per far pagare i debiti gli amici che non hanno mai dietro i soldi cartacei
+  stato: attivo
+  
   progetto: YourAnalyticTube
   repo: yt-community-advisor
   linguaggio: Python
