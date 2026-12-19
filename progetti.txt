@@ -29,6 +29,10 @@ arrivo: Workline
 data: dic 2026
 descrizione: Webapp per confrontare e cercare solo lavori in smart working
 
+arrivo: BestPayment
+data: dic 2026
+descrizione: applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)
+
 
 # ---------------- CATEGORIE ----------------
 
