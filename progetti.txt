@@ -21,10 +21,6 @@ altri-linguaggi: CSS
 
 # ---------------- IN ARRIVO ----------------
 
-arrivo: Dont waste your game
-data: dic 2026
-descrizione: Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher, solo per quella giornata
-
 arrivo: Workline
 data: dic 2026
 descrizione: Webapp per confrontare e cercare solo lavori in smart working
@@ -96,6 +92,12 @@ descrizione: App utili da usare anche su cellulare
 categoria: Application 🖥️
 lista: application
 descrizione: Applicazioni per PC
+
+  progetto: Dont waste your game
+  repo: dont-waste-your-game
+  linguaggio: C#
+  descrizione: Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher
+  stato: concluso
 
   progetto: Spostagiochi
   repo: sposta-giochi
