@@ -18,7 +18,7 @@
 
 Progetti pianificati, presto su GitHub
 
-<table><tr><td width="1280"><b>BestPayment</b> · 🔵 · <code>dic 2026</code><br>applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)</td></tr></table>
+<table><tr><td width="1280"><b>///</b> · 🔵 · <code>dic 2026</code><br>///</td></tr></table>
 
 ---
 
@@ -33,9 +33,10 @@ Legenda: 🔒 privato · 🟢 attivo · 🔵 pianificato · 🟡 in pausa · ☑
 <tr><td width="280"><a href="https://github.com/Lucytek/hellbot">HellBot</a> 🔒</td><td width="500">Smista immagini con l'AI</td><td width="100" align="center">☑️</td></tr>
 <tr><td width="280"><a href="https://github.com/Lucytek/community-discord-server-calendar">Community Calendar</a> 🔒</td><td width="500">Orari più attivi della community</td><td width="100" align="center">☑️</td></tr>
 <tr><td colspan="4"></td></tr>
-<tr><td width="400" rowspan="3" valign="top"><a href="https://github.com/stars/Lucytek/lists/app-phone"><b>App Phone 📱</b></a><br><sub>App utili da usare anche su cellulare</sub><br><br><img src="badges/python.svg" alt="Python"> <img src="badges/html.svg" alt="HTML"> <img src="badges/attivi-3.svg" alt="3 attivi"></td><td width="280"><a href="https://github.com/Lucytek/cacciaprezzi">Cacciaprezzi</a></td><td width="500">Confronto prezzi con storico e avvisi</td><td width="100" align="center">🟢</td></tr>
+<tr><td width="400" rowspan="4" valign="top"><a href="https://github.com/stars/Lucytek/lists/app-phone"><b>App Phone 📱</b></a><br><sub>App utili da usare anche su cellulare</sub><br><br><img src="badges/python.svg" alt="Python"> <img src="badges/html.svg" alt="HTML"> <img src="badges/javascript.svg" alt="JavaScript"> <img src="badges/attivi-4.svg" alt="4 attivi"></td><td width="280"><a href="https://github.com/Lucytek/cacciaprezzi">Cacciaprezzi</a></td><td width="500">Confronto prezzi con storico e avvisi</td><td width="100" align="center">🟢</td></tr>
 <tr><td width="280"><a href="https://github.com/Lucytek/cacciaspese">Cacciaspese</a></td><td width="500">Registro per monitorare abbonamenti e costi con scadenze</td><td width="100" align="center">🟢</td></tr>
 <tr><td width="280"><a href="https://github.com/Lucytek/service-car">Service Car</a> 🔒</td><td width="500">Registro manutenzioni dell'auto</td><td width="100" align="center">🟢</td></tr>
+<tr><td width="280"><a href="https://github.com/Lucytek/best-payment">Best Payment</a></td><td width="500">Applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)</td><td width="100" align="center">🟢</td></tr>
 <tr><td colspan="4"></td></tr>
 <tr><td width="400" rowspan="3" valign="top"><a href="https://github.com/stars/Lucytek/lists/application"><b>Application 🖥️</b></a><br><sub>Applicazioni per PC</sub><br><br><img src="badges/csharp.svg" alt="C#"></td><td width="280"><a href="https://github.com/Lucytek/dont-waste-your-game">Dont waste your game</a></td><td width="500">Notifica ogni giorno quali giochi sono gratis da riscattare sui vari launcher</td><td width="100" align="center">☑️</td></tr>
 <tr><td width="280"><a href="https://github.com/Lucytek/sposta-giochi">Spostagiochi</a></td><td width="500">Sposta giochi tra dischi senza riscaricarli</td><td width="100" align="center">☑️</td></tr>
