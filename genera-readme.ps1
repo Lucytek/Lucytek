@@ -75,10 +75,27 @@ foreach ($c in $categorie) {
     }
 }
 
-$badgeMancanti = New-Object System.Collections.ArrayList
-function Get-Badge([string]$file, [string]$alt) {
-    if ((Test-Path (Join-Path $cartella 'badges')) -and -not (Test-Path (Join-Path $cartella $file))) {
-        if (-not $badgeMancanti.Contains($file)) { [void]$badgeMancanti.Add($file) }
+# Colori dei badge: sfondo e testo, come quelli gia' presenti nella cartella badges.
+$BLU   = '#388bfd', '#4493f8'
+$VERDE = '#2ea043', '#3fb950'
+
+function New-BadgeSvg([string]$testo, [string[]]$colori) {
+    $w = [math]::Ceiling($testo.Length * 7.6 + 24)
+    $x = ($w / 2).ToString([Globalization.CultureInfo]::InvariantCulture)
+    "<svg xmlns=`"http://www.w3.org/2000/svg`" width=`"$w`" height=`"26`" viewBox=`"0 0 $w 26`">" +
+    "<rect width=`"$w`" height=`"26`" rx=`"13`" fill=`"$($colori[0])`" fill-opacity=`"0.2`"/>" +
+    "<text x=`"$x`" y=`"18`" text-anchor=`"middle`" font-family=`"-apple-system,Segoe UI,Helvetica,Arial,sans-serif`" " +
+    "font-size=`"14`" font-weight=`"500`" fill=`"$($colori[1])`">$(ConvertTo-Html $testo)</text></svg>"
+}
+
+# Un badge che manca viene creato: altrimenti su GitHub si vedrebbe un'immagine rotta.
+$badgeCreati = New-Object System.Collections.ArrayList
+function Get-Badge([string]$file, [string]$alt, [string[]]$colori) {
+    $percorso = Join-Path $cartella $file
+    if (-not (Test-Path $percorso)) {
+        [void](New-Item -ItemType Directory -Force (Split-Path $percorso))
+        [System.IO.File]::WriteAllText($percorso, (New-BadgeSvg $alt $colori), $utf8)
+        [void]$badgeCreati.Add($file)
     }
     "<img src=`"$file`" alt=`"$alt`">"
 }
@@ -102,8 +119,11 @@ foreach ($c in $categorie) {
     # badge: linguaggi usati nella categoria (in ordine) + numero di attivi
     $linguaggi = @($c.progetti | ForEach-Object { $_.linguaggio } | Select-Object -Unique)
     $attivi    = @($c.progetti | Where-Object { $_.stato -eq 'attivo' }).Count
-    $badge = @($linguaggi | ForEach-Object { Get-Badge (Get-NomeBadge $_) $_ })
-    if ($attivi -gt 0) { $badge += Get-Badge "badges/attivi-$attivi.svg" "$attivi attivi" }
+    $badge = @($linguaggi | ForEach-Object { Get-Badge (Get-NomeBadge $_) $_ $BLU })
+    if ($attivi -gt 0) {
+        $testo = if ($attivi -eq 1) { '1 attivo' } else { "$attivi attivi" }
+        $badge += Get-Badge "badges/attivi-$attivi.svg" $testo $VERDE
+    }
 
     $titolo = "<b>$(ConvertTo-Html $c.nome)</b>"
     if ($c.lista) { $titolo = "<a href=`"https://github.com/stars/$UTENTE/lists/$($c.lista)`">$titolo</a>" }
@@ -148,4 +168,4 @@ $out = $out.Replace("`r`n", "`n")
 
 $tot = @($categorie | ForEach-Object { $_.progetti }).Count
 Write-Host "README.md aggiornato: $($categorie.Count) categorie, $tot progetti, $($arrivi.Count) in arrivo."
-foreach ($b in $badgeMancanti) { Write-Warning "Manca il file $b nella cartella badges: crealo, altrimenti l'immagine non si vede." }
+foreach ($b in $badgeCreati) { Write-Host "Creato il badge $b" }
