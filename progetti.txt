@@ -21,9 +21,9 @@ altri-linguaggi: CSS
 
 # ---------------- IN ARRIVO ----------------
 
-arrivo: BestPayment
+arrivo: ///
 data: dic 2026
-descrizione: applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)
+descrizione: ///
 
 
 # ---------------- CATEGORIE ----------------
@@ -83,6 +83,12 @@ descrizione: App utili da usare anche su cellulare
   descrizione: Registro manutenzioni dell'auto
   stato: attivo
   privato: si
+
+  progetto: Best Payment
+  repo: best-payment
+  linguaggio: JavaScript
+  descrizione: Applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)
+  stato: attivo
 
 
 categoria: Application 🖥️
