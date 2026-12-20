@@ -21,10 +21,6 @@ altri-linguaggi: CSS
 
 # ---------------- IN ARRIVO ----------------
 
-arrivo: Workline
-data: dic 2026
-descrizione: Webapp per confrontare e cercare solo lavori in smart working
-
 arrivo: BestPayment
 data: dic 2026
 descrizione: applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)
@@ -114,6 +110,12 @@ descrizione: Applicazioni per PC
 categoria: Web App 🌐
 lista: web-app
 descrizione: Sistemi funzionanti da interfaccia web
+
+  progetto: Workline
+  repo: workline
+  linguaggio: JavaScript
+  descrizione: Webapp per confrontare e cercare solo lavori in smart working (con paga sempre visibile)
+  stato: attivo
 
   progetto: Tap money
   repo: tapmoney
