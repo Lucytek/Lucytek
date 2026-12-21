@@ -18,7 +18,7 @@
 
 Progetti pianificati, presto su GitHub
 
-<table><tr><td width="1280"><b>///</b> · 🔵 · <code>dic 2026</code><br>///</td></tr></table>
+<table><tr><td width="1280"><b>Amendx</b> · 🔵 · <code>dic 2026</code><br>App per tutti i possessori di una carta American Express, per aiutare a vedere i soldi rimanenti in automatico con le spese di Amex sul proprio conto</td></tr></table>
 
 ---
 
