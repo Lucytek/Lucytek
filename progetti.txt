@@ -21,9 +21,9 @@ altri-linguaggi: CSS
 
 # ---------------- IN ARRIVO ----------------
 
-arrivo: ///
+arrivo: Amendx
 data: dic 2026
-descrizione: ///
+descrizione: App per tutti i possessori di una carta American Express, per aiutare a vedere i soldi rimanenti in automatico con le spese di Amex sul proprio conto
 
 
 # ---------------- CATEGORIE ----------------
