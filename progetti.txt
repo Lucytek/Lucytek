@@ -73,12 +73,14 @@ descrizione: App utili da usare anche su cellulare
   linguaggio: Python
   descrizione: Confronto prezzi con storico e avvisi
   stato: attivo
+  privato: si
 
   progetto: Cacciaspese
   repo: cacciaspese
   linguaggio: HTML
   descrizione: Registro per monitorare abbonamenti e costi con scadenze
   stato: attivo
+  privato: si
 
   progetto: Service Car
   repo: service-car
@@ -92,6 +94,7 @@ descrizione: App utili da usare anche su cellulare
   linguaggio: JavaScript
   descrizione: Applicazione che in base alla spesa e al costo, ti suggerisce quale carta o servizio di pagamento usare (in modo da avere vantaggi o sconti)
   stato: attivo
+  privato: si
 
 
 categoria: Application 🖥️
@@ -131,6 +134,7 @@ descrizione: Sistemi funzionanti da interfaccia web
   linguaggio: JavaScript
   descrizione: Applicazione per far pagare i debiti gli amici che non hanno mai dietro i soldi cartacei
   stato: attivo
+  privato: si
   
   progetto: YourAnalyticTube
   repo: yt-community-advisor
