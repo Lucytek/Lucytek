@@ -25,6 +25,9 @@ arrivo: Amendx
 data: dic 2026
 descrizione: App per tutti i possessori di una carta American Express, per aiutare a vedere i soldi rimanenti in automatico con le spese di Amex sul proprio conto
 
+arrivo: Service Motorcycle
+data: dic 2026
+descrizione: Versione dell'app Service Car, ma solo e unicamente per le moto
 
 # ---------------- CATEGORIE ----------------
 
