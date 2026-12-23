@@ -73,7 +73,6 @@ descrizione: App utili da usare anche su cellulare
   linguaggio: Python
   descrizione: Confronto prezzi con storico e avvisi
   stato: attivo
-  privato: si
 
   progetto: Cacciaspese
   repo: cacciaspese
