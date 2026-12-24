@@ -160,13 +160,13 @@ descrizione: Mod sviluppate per Minecraft
   repo: rage-of-copper
   linguaggio: Java
   descrizione: Armi infuse col rame che scaricano elettricità a ogni colpo
-  stato: attivo
+  stato: concluso
 
   progetto: Rainbow Gun
   repo: rainbow-gun
   linguaggio: Java
   descrizione: Revolver arcobaleno a 7 colpi con un finale cinematico per ogni colore
-  stato: attivo
+  stato: concluso
 
 
 categoria: Stream Deck Plugin 🎛️
